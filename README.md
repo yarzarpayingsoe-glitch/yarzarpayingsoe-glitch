@@ -93,8 +93,8 @@
 <br/>  
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=yarzarpayingsoe-glitch&&style=flat-square" align="center" />
-</div>  
+  <img src="https://komarev.com/ghpvc/?username=yarzarpayingsoe-glitch&amp;style=flat-square&amp;color=00e676" alt="Profile Views" />
+</div>
   
 
 <br/>  
