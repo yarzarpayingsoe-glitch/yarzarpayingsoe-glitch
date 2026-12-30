@@ -76,6 +76,13 @@
 <br/>  
 
 
+## GitHub Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yarzarpayingsoe-glitch/yarzarpayingsoe-glitch/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yarzarpayingsoe-glitch/yarzarpayingsoe-glitch/output/github-snake.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/yarzarpayingsoe-glitch/yarzarpayingsoe-glitch/output/github-snake.svg" alt="GitHub contributions snake animation">
+</picture>
+<br>
 ## Recent Blog Posts  
   
 
